@@ -1,47 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#171F33"/>
-      <stop offset="1" stop-color="#060E20"/>
+      <stop offset="0" stop-color="#1A2342"/>
+      <stop offset="1" stop-color="#0B1326"/>
     </linearGradient>
-    <linearGradient id="cloudBody" x1="0.18" y1="0" x2="0.82" y2="1">
-      <stop offset="0" stop-color="#E6F9FF"/>
-      <stop offset="0.48" stop-color="#4CD7F6"/>
-      <stop offset="1" stop-color="#4F46E5"/>
-    </linearGradient>
-    <linearGradient id="limb" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4CD7F6"/>
-      <stop offset="1" stop-color="#4F46E5"/>
-    </linearGradient>
-    <radialGradient id="sheen" cx="0.36" cy="0.28" r="0.48">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.42"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    <radialGradient id="glow" cx="0.5" cy="0.54" r="0.46">
+      <stop offset="0" stop-color="#4F46E5" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="cloud" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#B9F2FF"/>
+      <stop offset="1" stop-color="#4CD7F6"/>
+    </linearGradient>
+    <linearGradient id="antenna" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C3C0FF"/>
+      <stop offset="1" stop-color="#4CD7F6"/>
+    </linearGradient>
   </defs>
 
-  <rect width="512" height="512" rx="112" fill="url(#tile)"/>
+  <!-- tile squircle -->
+  <rect x="6" y="6" width="500" height="500" rx="116" fill="url(#tile)" stroke="#4F46E5" stroke-opacity="0.45" stroke-width="10"/>
+  <rect width="512" height="512" rx="116" fill="url(#glow)"/>
 
-  <!-- antenas (saindo do domo superior da nuvem) -->
-  <path d="M230 162 C 218 124, 192 104, 166 106" fill="none" stroke="url(#limb)" stroke-width="13" stroke-linecap="round"/>
-  <path d="M282 162 C 294 124, 320 104, 346 106" fill="none" stroke="url(#limb)" stroke-width="13" stroke-linecap="round"/>
+  <!-- 2 antenas grossas e nítidas (legíveis mesmo em 24x24) -->
+  <path d="M222 178 C 210 128, 180 96, 140 94" fill="none" stroke="url(#antenna)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M290 178 C 302 128, 332 96, 372 94" fill="none" stroke="url(#antenna)" stroke-width="24" stroke-linecap="round"/>
 
-  <!-- patas (emergindo simetricamente das laterais da nuvem) -->
-  <g fill="none" stroke="url(#limb)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M132 276 L92 256 L72 274"/>
-    <path d="M126 334 L82 338 L66 364"/>
-    <path d="M180 370 L160 408 L174 436"/>
-    <path d="M380 276 L420 256 L440 274"/>
-    <path d="M386 334 L430 338 L446 364"/>
-    <path d="M332 370 L352 408 L338 436"/>
-  </g>
+  <!-- nuvem ampla, brilhante e inconfundível -->
+  <path d="M148 392 H368 C412 392 444 358 444 316 C444 276 416 244 378 239 C368 184 318 158 256 158 C196 158 148 188 136 240 C98 245 68 276 68 318 C68 360 104 392 148 392 Z" fill="url(#cloud)"/>
 
-  <!-- corpo principal = nuvem ampla e inconfundível -->
-  <path d="M170 374 H346 C382 374 406 348 406 314 C406 282 384 256 352 252 C344 196 304 156 256 156 C210 156 172 192 162 242 C130 246 106 274 106 308 C106 346 134 374 170 374 Z" fill="url(#cloudBody)"/>
-  <path d="M170 374 H346 C382 374 406 348 406 314 C406 282 384 256 352 252 C344 196 304 156 256 156 C210 156 172 192 162 242 C130 246 106 274 106 308 C106 346 134 374 170 374 Z" fill="url(#sheen)"/>
-
-  <!-- seta de upload recortada no centro da nuvem -->
-  <g fill="none" stroke="#060E20" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M256 334 V248"/>
-    <path d="M214 288 L256 244 L298 288"/>
+  <!-- seta de upload bold central -->
+  <g fill="none" stroke="#0B1326" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 346 V246"/>
+    <path d="M204 294 L256 242 L308 294"/>
   </g>
 </svg>
