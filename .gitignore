@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+client_secret*.json
+credentials.json
+*.pem
+*.key
+src-tauri/target
+src-tauri/gen
+.DS_Store
+Thumbs.db
