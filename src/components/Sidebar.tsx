@@ -44,7 +44,7 @@ export function Sidebar({
   return (
     <aside className="flex h-full w-[240px] shrink-0 flex-col border-r border-[#464555]/50 bg-[#060E20]">
       {/* Brand mark */}
-      <div className="flex h-[68px] items-center gap-3 border-b border-[#464555]/40 px-5">
+      <div className="flex h-[64px] shrink-0 items-center gap-3 border-b border-[#464555]/40 px-4">
         <img
           src={bugcloudLogo}
           alt="BugCloud"
@@ -59,7 +59,7 @@ export function Sidebar({
       </div>
 
       {/* Navigation */}
-      <nav className="flex-1 space-y-1 px-3 py-4">
+      <nav className="min-h-0 flex-1 space-y-1 overflow-y-auto px-3 py-3">
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon;
           const active = activeRoute === item.id;
@@ -90,7 +90,7 @@ export function Sidebar({
         })}
 
         {/* Monitored folder chip */}
-        <div className="pt-6">
+        <div className="pt-4">
           <div className="px-3 pb-2 text-[12px] font-medium uppercase tracking-wider text-[#918FA1]">
             Pasta monitorada
           </div>
@@ -116,11 +116,11 @@ export function Sidebar({
       </nav>
 
       {/* Bottom status cards */}
-      <div className="space-y-2.5 border-t border-[#464555]/40 p-3">
+      <div className="shrink-0 space-y-2 border-t border-[#464555]/40 p-2.5">
         <button
           type="button"
           onClick={() => onNavigate('settings')}
-          className="flex w-full items-center gap-2.5 rounded-[10px] border border-[#464555]/50 bg-[#131B2E] px-3 py-2.5 text-left transition-colors hover:bg-[#171F33]"
+          className="flex w-full items-center gap-2.5 rounded-[10px] border border-[#464555]/50 bg-[#131B2E] px-3 py-2 text-left transition-colors hover:bg-[#171F33]"
         >
           <span
             className={`h-2.5 w-2.5 shrink-0 rounded-full ${

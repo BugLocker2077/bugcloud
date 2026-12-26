@@ -97,9 +97,9 @@ export function ProjectInspector({
   const projectBackups = backups.filter((b) => b.project_id === project.id).slice(0, 6);
 
   return (
-    <aside className="flex h-full w-[380px] shrink-0 flex-col border-l border-[#464555]/50 bg-[#131B2E]">
+    <aside className="flex h-full w-[380px] shrink-0 flex-col overflow-hidden rounded-[12px] border border-[#464555]/50 bg-[#131B2E]">
       {/* Header */}
-      <div className="flex items-start justify-between border-b border-[#464555]/40 p-5">
+      <div className="flex items-start justify-between border-b border-[#464555]/40 p-4">
         <div className="min-w-0 flex-1 pr-2">
           <div className="flex items-center gap-2">
             <h2 className="font-display truncate text-[18px] font-semibold text-[#DAE2FD]">
@@ -130,7 +130,7 @@ export function ProjectInspector({
       </div>
 
       {/* Scrollable Body */}
-      <div className="flex-1 space-y-5 overflow-y-auto p-5">
+      <div className="flex-1 space-y-4 overflow-y-auto p-4">
         {/* Primary Actions */}
         <div className="flex gap-2">
           <button
